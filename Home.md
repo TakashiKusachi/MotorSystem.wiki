@@ -1,7 +1,7 @@
 # モータシステム詳細
 
 ## CAN通信からの制御
-CAN通信での制御プロトコルに関しては[リンク参照](CAN通信からの制御.md)
+CAN通信での制御プロトコルに関しては[[リンク参照|CAN通信からの制御.md]]
 なお、ホスト側のアプリケーション例は[CentralLibrary](https://github.com/KogakuRobo/Central-/wiki)に導入してあるので参照して下さい。
 
 ## 制御仕様
