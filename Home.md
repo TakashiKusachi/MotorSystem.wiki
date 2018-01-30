@@ -18,3 +18,8 @@ CAN通信での制御プロトコルに関しては[リンク参照](CAN通信�
 <img src="circuit/img/motorsystem_mdv9_bottom.png">
 <figcaption>モタドラ裏面図</figcaption>
 </figure>  
+
+<!--
+　画像の挿入は、wikiフォルダ原点からの相対参照になります。
+　フォルダ内の.mdでも、相対参照はwikiフォルダ原点になります。
+-->
